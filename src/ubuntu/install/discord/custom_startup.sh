@@ -60,7 +60,7 @@ kasm_startup() {
         set +x
         while true
         do
-            if ! pgrep -x $PGREP > /dev/null
+            if ! pgrep -ix "$PGREP" > /dev/null
             then
                 /usr/bin/filter_ready
                 /usr/bin/desktop_ready
